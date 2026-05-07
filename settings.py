@@ -1,7 +1,7 @@
 N = 23
 K = 12
 
-SYSTEMCODE = 1
+SYSTEMCODE = 0
 
 OUT = [
     # x^0 + x^2 + x^4...
